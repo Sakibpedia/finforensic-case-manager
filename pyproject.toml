@@ -1,0 +1,18 @@
+[project]
+name = "finforensic-case-manager"
+version = "1.0.0"
+description = "Organise findings, evidence hashes and notes into a portable offline case file."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["finforensic_case_manager*"]

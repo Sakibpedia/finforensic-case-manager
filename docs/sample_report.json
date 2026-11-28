@@ -1,0 +1,36 @@
+{
+  "case_id": "CASE-LOCAL",
+  "items": [
+    {
+      "index": 0,
+      "title": "item 0",
+      "note": "",
+      "hash": "f5201cf555e7b13e"
+    },
+    {
+      "index": 1,
+      "title": "item 1",
+      "note": "",
+      "hash": "acadda60a86d56e8"
+    },
+    {
+      "index": 2,
+      "title": "item 2",
+      "note": "",
+      "hash": "7f5f00f1199c4532"
+    },
+    {
+      "index": 3,
+      "title": "item 3",
+      "note": "",
+      "hash": "b312f0af7ea65f88"
+    }
+  ],
+  "evidence": [
+    "f5201cf555e7b13e",
+    "acadda60a86d56e8",
+    "7f5f00f1199c4532",
+    "b312f0af7ea65f88"
+  ],
+  "summary": "4 case items"
+}
