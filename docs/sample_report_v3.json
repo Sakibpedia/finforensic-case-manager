@@ -1,0 +1,1332 @@
+{
+  "case_id": "CASE-LOCAL",
+  "items": [
+    {
+      "index": 0,
+      "title": "item 0",
+      "note": "",
+      "hash": "f5201cf555e7b13e"
+    },
+    {
+      "index": 1,
+      "title": "item 1",
+      "note": "",
+      "hash": "acadda60a86d56e8"
+    },
+    {
+      "index": 2,
+      "title": "item 2",
+      "note": "",
+      "hash": "7f5f00f1199c4532"
+    },
+    {
+      "index": 3,
+      "title": "item 3",
+      "note": "",
+      "hash": "b312f0af7ea65f88"
+    },
+    {
+      "index": 4,
+      "title": "item 4",
+      "note": "",
+      "hash": "608b5cfa8e3731f1"
+    },
+    {
+      "index": 5,
+      "title": "item 5",
+      "note": "",
+      "hash": "cc7ff3eb6fcf9cba"
+    },
+    {
+      "index": 6,
+      "title": "item 6",
+      "note": "",
+      "hash": "dd0ff3e48ec39750"
+    },
+    {
+      "index": 7,
+      "title": "item 7",
+      "note": "",
+      "hash": "860b19ff06cdec8e"
+    },
+    {
+      "index": 8,
+      "title": "item 8",
+      "note": "",
+      "hash": "491363af0b88d6c7"
+    },
+    {
+      "index": 9,
+      "title": "item 9",
+      "note": "",
+      "hash": "3ab9301ea804e5a0"
+    },
+    {
+      "index": 10,
+      "title": "item 10",
+      "note": "",
+      "hash": "9f041377a416d39e"
+    },
+    {
+      "index": 11,
+      "title": "item 11",
+      "note": "",
+      "hash": "be847a1c37c23787"
+    },
+    {
+      "index": 12,
+      "title": "item 12",
+      "note": "",
+      "hash": "89c19cf5803ff0ea"
+    },
+    {
+      "index": 13,
+      "title": "item 13",
+      "note": "",
+      "hash": "19ad33b74c680dde"
+    },
+    {
+      "index": 14,
+      "title": "item 14",
+      "note": "",
+      "hash": "f2f1dcd53f9d6ff2"
+    },
+    {
+      "index": 15,
+      "title": "item 15",
+      "note": "",
+      "hash": "d3d4e17869a06a59"
+    },
+    {
+      "index": 16,
+      "title": "item 16",
+      "note": "",
+      "hash": "cfa6054254e1bafc"
+    },
+    {
+      "index": 17,
+      "title": "item 17",
+      "note": "",
+      "hash": "83c831942985fa70"
+    },
+    {
+      "index": 18,
+      "title": "item 18",
+      "note": "",
+      "hash": "33ec523937037e2b"
+    },
+    {
+      "index": 19,
+      "title": "item 19",
+      "note": "",
+      "hash": "62dba6ea006b1583"
+    },
+    {
+      "index": 20,
+      "title": "item 20",
+      "note": "",
+      "hash": "bbea4e7d5dbc3c6f"
+    },
+    {
+      "index": 21,
+      "title": "item 21",
+      "note": "",
+      "hash": "18561dec1c3171ac"
+    },
+    {
+      "index": 22,
+      "title": "item 22",
+      "note": "",
+      "hash": "f9aa052097f10c07"
+    },
+    {
+      "index": 23,
+      "title": "item 23",
+      "note": "",
+      "hash": "54211b941b9d3536"
+    },
+    {
+      "index": 24,
+      "title": "item 24",
+      "note": "",
+      "hash": "50fdac78c3d0c1fe"
+    },
+    {
+      "index": 25,
+      "title": "item 25",
+      "note": "",
+      "hash": "0b185689113aa383"
+    },
+    {
+      "index": 26,
+      "title": "item 26",
+      "note": "",
+      "hash": "42c5da960e56a896"
+    },
+    {
+      "index": 27,
+      "title": "item 27",
+      "note": "",
+      "hash": "52b294ebb66cf8d5"
+    },
+    {
+      "index": 28,
+      "title": "item 28",
+      "note": "",
+      "hash": "f111fb4165f523c7"
+    },
+    {
+      "index": 29,
+      "title": "item 29",
+      "note": "",
+      "hash": "de19ec37690eae47"
+    },
+    {
+      "index": 30,
+      "title": "item 30",
+      "note": "",
+      "hash": "6c2449141ea7a0f0"
+    },
+    {
+      "index": 31,
+      "title": "item 31",
+      "note": "",
+      "hash": "7cba435e8211070d"
+    },
+    {
+      "index": 32,
+      "title": "item 32",
+      "note": "",
+      "hash": "4db6af54cd0a403a"
+    },
+    {
+      "index": 33,
+      "title": "item 33",
+      "note": "",
+      "hash": "c3042d7c8d825560"
+    },
+    {
+      "index": 34,
+      "title": "item 34",
+      "note": "",
+      "hash": "5c06a90026943a64"
+    },
+    {
+      "index": 35,
+      "title": "item 35",
+      "note": "",
+      "hash": "75d00e5b40dc6a9b"
+    },
+    {
+      "index": 36,
+      "title": "item 36",
+      "note": "",
+      "hash": "00839e00d7376546"
+    },
+    {
+      "index": 37,
+      "title": "item 37",
+      "note": "",
+      "hash": "c4c7cf7fd1bae408"
+    },
+    {
+      "index": 38,
+      "title": "item 38",
+      "note": "",
+      "hash": "7356e10e3f389699"
+    },
+    {
+      "index": 39,
+      "title": "item 39",
+      "note": "",
+      "hash": "17f90a1987624228"
+    },
+    {
+      "index": 40,
+      "title": "item 40",
+      "note": "",
+      "hash": "2de81361f3d94cec"
+    },
+    {
+      "index": 41,
+      "title": "item 41",
+      "note": "",
+      "hash": "b195319e86dd088a"
+    },
+    {
+      "index": 42,
+      "title": "item 42",
+      "note": "",
+      "hash": "b344f202a2e9fc22"
+    },
+    {
+      "index": 43,
+      "title": "item 43",
+      "note": "",
+      "hash": "aabeee8b99d86830"
+    },
+    {
+      "index": 44,
+      "title": "item 44",
+      "note": "",
+      "hash": "b1c11ccef13d907d"
+    },
+    {
+      "index": 45,
+      "title": "item 45",
+      "note": "",
+      "hash": "0c3fad7d0bf74271"
+    },
+    {
+      "index": 46,
+      "title": "item 46",
+      "note": "",
+      "hash": "69d642bbbc2d3300"
+    },
+    {
+      "index": 47,
+      "title": "item 47",
+      "note": "",
+      "hash": "695301af056cccdd"
+    },
+    {
+      "index": 48,
+      "title": "item 48",
+      "note": "",
+      "hash": "467f6acfa4ee3d93"
+    },
+    {
+      "index": 49,
+      "title": "item 49",
+      "note": "",
+      "hash": "f7c474de1a804535"
+    },
+    {
+      "index": 50,
+      "title": "item 50",
+      "note": "",
+      "hash": "76c665a941bfd988"
+    },
+    {
+      "index": 51,
+      "title": "item 51",
+      "note": "",
+      "hash": "6c03254409ac9e15"
+    },
+    {
+      "index": 52,
+      "title": "item 52",
+      "note": "",
+      "hash": "9f2dcde693ca9e9d"
+    },
+    {
+      "index": 53,
+      "title": "item 53",
+      "note": "",
+      "hash": "3974eb84cb36b7b6"
+    },
+    {
+      "index": 54,
+      "title": "item 54",
+      "note": "",
+      "hash": "41186d2c6ee79746"
+    },
+    {
+      "index": 55,
+      "title": "item 55",
+      "note": "",
+      "hash": "8383c265b54a4ded"
+    },
+    {
+      "index": 56,
+      "title": "item 56",
+      "note": "",
+      "hash": "505a34566fbea10e"
+    },
+    {
+      "index": 57,
+      "title": "item 57",
+      "note": "",
+      "hash": "345cd6ad70b08588"
+    },
+    {
+      "index": 58,
+      "title": "item 58",
+      "note": "",
+      "hash": "ca890729c79d6bda"
+    },
+    {
+      "index": 59,
+      "title": "item 59",
+      "note": "",
+      "hash": "9fd47ffd9623535a"
+    },
+    {
+      "index": 60,
+      "title": "item 60",
+      "note": "",
+      "hash": "f8c2f755728b7e80"
+    },
+    {
+      "index": 61,
+      "title": "item 61",
+      "note": "",
+      "hash": "efe50539de854ac3"
+    },
+    {
+      "index": 62,
+      "title": "item 62",
+      "note": "",
+      "hash": "4fb6104080c84af4"
+    },
+    {
+      "index": 63,
+      "title": "item 63",
+      "note": "",
+      "hash": "e5446aa4e5af04ea"
+    },
+    {
+      "index": 64,
+      "title": "item 64",
+      "note": "",
+      "hash": "90cffd23797f6289"
+    },
+    {
+      "index": 65,
+      "title": "item 65",
+      "note": "",
+      "hash": "92d9e688fb359474"
+    },
+    {
+      "index": 66,
+      "title": "item 66",
+      "note": "",
+      "hash": "d5143f9a40c6ad20"
+    },
+    {
+      "index": 67,
+      "title": "item 67",
+      "note": "",
+      "hash": "1bcabcc17e041f39"
+    },
+    {
+      "index": 68,
+      "title": "item 68",
+      "note": "",
+      "hash": "58a787ecc3c46b78"
+    },
+    {
+      "index": 69,
+      "title": "item 69",
+      "note": "",
+      "hash": "51cb8ddce2da749f"
+    },
+    {
+      "index": 70,
+      "title": "item 70",
+      "note": "",
+      "hash": "8258b4add2b338e2"
+    },
+    {
+      "index": 71,
+      "title": "item 71",
+      "note": "",
+      "hash": "ada5a7232b023442"
+    },
+    {
+      "index": 72,
+      "title": "item 72",
+      "note": "",
+      "hash": "26b657080995b86e"
+    },
+    {
+      "index": 73,
+      "title": "item 73",
+      "note": "",
+      "hash": "92d5803c68461a79"
+    },
+    {
+      "index": 74,
+      "title": "item 74",
+      "note": "",
+      "hash": "fde1a43a967d2f6c"
+    },
+    {
+      "index": 75,
+      "title": "item 75",
+      "note": "",
+      "hash": "8f460f7f03c7a1a0"
+    },
+    {
+      "index": 76,
+      "title": "item 76",
+      "note": "",
+      "hash": "2f30f93a206b7b61"
+    },
+    {
+      "index": 77,
+      "title": "item 77",
+      "note": "",
+      "hash": "e016e8ed6de321ac"
+    },
+    {
+      "index": 78,
+      "title": "item 78",
+      "note": "",
+      "hash": "1bb9234143ca1d30"
+    },
+    {
+      "index": 79,
+      "title": "item 79",
+      "note": "",
+      "hash": "be2bae813343fe81"
+    },
+    {
+      "index": 80,
+      "title": "item 80",
+      "note": "",
+      "hash": "4607b71a2c008aad"
+    },
+    {
+      "index": 81,
+      "title": "item 81",
+      "note": "",
+      "hash": "91c6128315d01028"
+    },
+    {
+      "index": 82,
+      "title": "item 82",
+      "note": "",
+      "hash": "aa7281b644619138"
+    },
+    {
+      "index": 83,
+      "title": "item 83",
+      "note": "",
+      "hash": "d6bb63c69237e258"
+    },
+    {
+      "index": 84,
+      "title": "item 84",
+      "note": "",
+      "hash": "538286a03363d1ad"
+    },
+    {
+      "index": 85,
+      "title": "item 85",
+      "note": "",
+      "hash": "6fd3650a9b102317"
+    },
+    {
+      "index": 86,
+      "title": "item 86",
+      "note": "",
+      "hash": "cd34c99f045fa7a0"
+    }
+  ],
+  "evidence": [
+    "f5201cf555e7b13e",
+    "acadda60a86d56e8",
+    "7f5f00f1199c4532",
+    "b312f0af7ea65f88",
+    "608b5cfa8e3731f1",
+    "cc7ff3eb6fcf9cba",
+    "dd0ff3e48ec39750",
+    "860b19ff06cdec8e",
+    "491363af0b88d6c7",
+    "3ab9301ea804e5a0",
+    "9f041377a416d39e",
+    "be847a1c37c23787",
+    "89c19cf5803ff0ea",
+    "19ad33b74c680dde",
+    "f2f1dcd53f9d6ff2",
+    "d3d4e17869a06a59",
+    "cfa6054254e1bafc",
+    "83c831942985fa70",
+    "33ec523937037e2b",
+    "62dba6ea006b1583",
+    "bbea4e7d5dbc3c6f",
+    "18561dec1c3171ac",
+    "f9aa052097f10c07",
+    "54211b941b9d3536",
+    "50fdac78c3d0c1fe",
+    "0b185689113aa383",
+    "42c5da960e56a896",
+    "52b294ebb66cf8d5",
+    "f111fb4165f523c7",
+    "de19ec37690eae47",
+    "6c2449141ea7a0f0",
+    "7cba435e8211070d",
+    "4db6af54cd0a403a",
+    "c3042d7c8d825560",
+    "5c06a90026943a64",
+    "75d00e5b40dc6a9b",
+    "00839e00d7376546",
+    "c4c7cf7fd1bae408",
+    "7356e10e3f389699",
+    "17f90a1987624228",
+    "2de81361f3d94cec",
+    "b195319e86dd088a",
+    "b344f202a2e9fc22",
+    "aabeee8b99d86830",
+    "b1c11ccef13d907d",
+    "0c3fad7d0bf74271",
+    "69d642bbbc2d3300",
+    "695301af056cccdd",
+    "467f6acfa4ee3d93",
+    "f7c474de1a804535",
+    "76c665a941bfd988",
+    "6c03254409ac9e15",
+    "9f2dcde693ca9e9d",
+    "3974eb84cb36b7b6",
+    "41186d2c6ee79746",
+    "8383c265b54a4ded",
+    "505a34566fbea10e",
+    "345cd6ad70b08588",
+    "ca890729c79d6bda",
+    "9fd47ffd9623535a",
+    "f8c2f755728b7e80",
+    "efe50539de854ac3",
+    "4fb6104080c84af4",
+    "e5446aa4e5af04ea",
+    "90cffd23797f6289",
+    "92d9e688fb359474",
+    "d5143f9a40c6ad20",
+    "1bcabcc17e041f39",
+    "58a787ecc3c46b78",
+    "51cb8ddce2da749f",
+    "8258b4add2b338e2",
+    "ada5a7232b023442",
+    "26b657080995b86e",
+    "92d5803c68461a79",
+    "fde1a43a967d2f6c",
+    "8f460f7f03c7a1a0",
+    "2f30f93a206b7b61",
+    "e016e8ed6de321ac",
+    "1bb9234143ca1d30",
+    "be2bae813343fe81",
+    "4607b71a2c008aad",
+    "91c6128315d01028",
+    "aa7281b644619138",
+    "d6bb63c69237e258",
+    "538286a03363d1ad",
+    "6fd3650a9b102317",
+    "cd34c99f045fa7a0"
+  ],
+  "summary": "87 case items",
+  "ml_risk": {
+    "summary": "87 ML scores",
+    "scores": [
+      {
+        "index": 0,
+        "risk": 0.7347
+      },
+      {
+        "index": 1,
+        "risk": 0.7437
+      },
+      {
+        "index": 2,
+        "risk": 0.782
+      },
+      {
+        "index": 3,
+        "risk": 0.8389
+      },
+      {
+        "index": 4,
+        "risk": 0.808
+      },
+      {
+        "index": 5,
+        "risk": 0.673
+      },
+      {
+        "index": 6,
+        "risk": 0.7036
+      },
+      {
+        "index": 7,
+        "risk": 0.8336
+      },
+      {
+        "index": 8,
+        "risk": 0.8249
+      },
+      {
+        "index": 9,
+        "risk": 0.781
+      },
+      {
+        "index": 10,
+        "risk": 0.6459
+      },
+      {
+        "index": 11,
+        "risk": 0.7622
+      },
+      {
+        "index": 12,
+        "risk": 0.86
+      },
+      {
+        "index": 13,
+        "risk": 0.8135
+      },
+      {
+        "index": 14,
+        "risk": 0.7065
+      },
+      {
+        "index": 15,
+        "risk": 0.6785
+      },
+      {
+        "index": 16,
+        "risk": 0.7738
+      },
+      {
+        "index": 17,
+        "risk": 0.7725
+      },
+      {
+        "index": 18,
+        "risk": 0.878
+      },
+      {
+        "index": 19,
+        "risk": 0.6421
+      },
+      {
+        "index": 20,
+        "risk": 0.6739
+      },
+      {
+        "index": 21,
+        "risk": 0.7762
+      },
+      {
+        "index": 22,
+        "risk": 0.6598
+      },
+      {
+        "index": 23,
+        "risk": 0.7293
+      },
+      {
+        "index": 24,
+        "risk": 0.7406
+      },
+      {
+        "index": 25,
+        "risk": 0.7802
+      },
+      {
+        "index": 26,
+        "risk": 0.8079
+      },
+      {
+        "index": 27,
+        "risk": 0.8978
+      },
+      {
+        "index": 28,
+        "risk": 0.8026
+      },
+      {
+        "index": 29,
+        "risk": 0.8054
+      },
+      {
+        "index": 30,
+        "risk": 0.7679
+      },
+      {
+        "index": 31,
+        "risk": 0.7654
+      },
+      {
+        "index": 32,
+        "risk": 0.768
+      },
+      {
+        "index": 33,
+        "risk": 0.7988
+      },
+      {
+        "index": 34,
+        "risk": 0.7866
+      },
+      {
+        "index": 35,
+        "risk": 0.6913
+      },
+      {
+        "index": 36,
+        "risk": 0.7601
+      },
+      {
+        "index": 37,
+        "risk": 0.796
+      },
+      {
+        "index": 38,
+        "risk": 0.7991
+      },
+      {
+        "index": 39,
+        "risk": 0.7751
+      },
+      {
+        "index": 40,
+        "risk": 0.7021
+      },
+      {
+        "index": 41,
+        "risk": 0.7207
+      },
+      {
+        "index": 42,
+        "risk": 0.7551
+      },
+      {
+        "index": 43,
+        "risk": 0.6933
+      },
+      {
+        "index": 44,
+        "risk": 0.8046
+      },
+      {
+        "index": 45,
+        "risk": 0.6737
+      },
+      {
+        "index": 46,
+        "risk": 0.7693
+      },
+      {
+        "index": 47,
+        "risk": 0.7562
+      },
+      {
+        "index": 48,
+        "risk": 0.8331
+      },
+      {
+        "index": 49,
+        "risk": 0.8126
+      },
+      {
+        "index": 50,
+        "risk": 0.7929
+      },
+      {
+        "index": 51,
+        "risk": 0.843
+      },
+      {
+        "index": 52,
+        "risk": 0.7698
+      },
+      {
+        "index": 53,
+        "risk": 0.6879
+      },
+      {
+        "index": 54,
+        "risk": 0.8067
+      },
+      {
+        "index": 55,
+        "risk": 0.7552
+      },
+      {
+        "index": 56,
+        "risk": 0.8075
+      },
+      {
+        "index": 57,
+        "risk": 0.803
+      },
+      {
+        "index": 58,
+        "risk": 0.7291
+      },
+      {
+        "index": 59,
+        "risk": 0.7678
+      },
+      {
+        "index": 60,
+        "risk": 0.6704
+      },
+      {
+        "index": 61,
+        "risk": 0.8401
+      },
+      {
+        "index": 62,
+        "risk": 0.8377
+      },
+      {
+        "index": 63,
+        "risk": 0.7568
+      },
+      {
+        "index": 64,
+        "risk": 0.8055
+      },
+      {
+        "index": 65,
+        "risk": 0.8478
+      },
+      {
+        "index": 66,
+        "risk": 0.7658
+      },
+      {
+        "index": 67,
+        "risk": 0.7539
+      },
+      {
+        "index": 68,
+        "risk": 0.7446
+      },
+      {
+        "index": 69,
+        "risk": 0.7742
+      },
+      {
+        "index": 70,
+        "risk": 0.7683
+      },
+      {
+        "index": 71,
+        "risk": 0.6731
+      },
+      {
+        "index": 72,
+        "risk": 0.8067
+      },
+      {
+        "index": 73,
+        "risk": 0.738
+      },
+      {
+        "index": 74,
+        "risk": 0.7761
+      },
+      {
+        "index": 75,
+        "risk": 0.7281
+      },
+      {
+        "index": 76,
+        "risk": 0.8231
+      },
+      {
+        "index": 77,
+        "risk": 0.7571
+      },
+      {
+        "index": 78,
+        "risk": 0.7909
+      },
+      {
+        "index": 79,
+        "risk": 0.7995
+      },
+      {
+        "index": 80,
+        "risk": 0.8584
+      },
+      {
+        "index": 81,
+        "risk": 0.8584
+      },
+      {
+        "index": 82,
+        "risk": 0.8584
+      },
+      {
+        "index": 83,
+        "risk": 0.8584
+      },
+      {
+        "index": 84,
+        "risk": 0.8538
+      },
+      {
+        "index": 85,
+        "risk": 0.8538
+      },
+      {
+        "index": 86,
+        "risk": 0.7347
+      }
+    ]
+  },
+  "rule_engine": {
+    "summary": "6 rule alerts"
+  },
+  "explanations": [
+    {
+      "subject": "Entity 11",
+      "reasons": [
+        "ML model risk is high (0.73)"
+      ],
+      "combined_score": 0.3674
+    },
+    {
+      "subject": "Entity 20",
+      "reasons": [
+        "ML model risk is high (0.74)"
+      ],
+      "combined_score": 0.3719
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.391
+    },
+    {
+      "subject": "Entity 20",
+      "reasons": [
+        "ML model risk is high (0.84)"
+      ],
+      "combined_score": 0.4194
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.404
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is medium (0.67)"
+      ],
+      "combined_score": 0.3365
+    },
+    {
+      "subject": "Entity 03",
+      "reasons": [
+        "ML model risk is high (0.70)"
+      ],
+      "combined_score": 0.3518
+    },
+    {
+      "subject": "Entity 10",
+      "reasons": [
+        "ML model risk is high (0.83)"
+      ],
+      "combined_score": 0.4168
+    },
+    {
+      "subject": "Entity 19",
+      "reasons": [
+        "ML model risk is high (0.82)"
+      ],
+      "combined_score": 0.4124
+    },
+    {
+      "subject": "Entity 15",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3905
+    },
+    {
+      "subject": "Entity 04",
+      "reasons": [
+        "ML model risk is medium (0.65)"
+      ],
+      "combined_score": 0.323
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.3811
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.86)"
+      ],
+      "combined_score": 0.43
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4068
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.71)"
+      ],
+      "combined_score": 0.3533
+    },
+    {
+      "subject": "Entity 15",
+      "reasons": [
+        "ML model risk is medium (0.68)"
+      ],
+      "combined_score": 0.3392
+    },
+    {
+      "subject": "Entity 13",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3869
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3862
+    },
+    {
+      "subject": "Entity 09",
+      "reasons": [
+        "ML model risk is high (0.88)"
+      ],
+      "combined_score": 0.439
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is medium (0.64)"
+      ],
+      "combined_score": 0.3211
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is medium (0.67)"
+      ],
+      "combined_score": 0.337
+    },
+    {
+      "subject": "Entity 02",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3881
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is medium (0.66)"
+      ],
+      "combined_score": 0.3299
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.73)"
+      ],
+      "combined_score": 0.3646
+    },
+    {
+      "subject": "Entity 07",
+      "reasons": [
+        "ML model risk is high (0.74)"
+      ],
+      "combined_score": 0.3703
+    },
+    {
+      "subject": "Entity 03",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3901
+    },
+    {
+      "subject": "Entity 07",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4039
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is high (0.90)"
+      ],
+      "combined_score": 0.4489
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.4013
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4027
+    },
+    {
+      "subject": "Entity 10",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.384
+    },
+    {
+      "subject": "Entity 10",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3827
+    },
+    {
+      "subject": "Entity 13",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.384
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.3994
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is high (0.79)"
+      ],
+      "combined_score": 0.3933
+    },
+    {
+      "subject": "Entity 16",
+      "reasons": [
+        "ML model risk is medium (0.69)"
+      ],
+      "combined_score": 0.3457
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.38
+    },
+    {
+      "subject": "Entity 08",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.398
+    },
+    {
+      "subject": "Entity 07",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.3996
+    },
+    {
+      "subject": "Entity 02",
+      "reasons": [
+        "ML model risk is high (0.78)"
+      ],
+      "combined_score": 0.3876
+    },
+    {
+      "subject": "Entity 01",
+      "reasons": [
+        "ML model risk is high (0.70)"
+      ],
+      "combined_score": 0.351
+    },
+    {
+      "subject": "Entity 06",
+      "reasons": [
+        "ML model risk is high (0.72)"
+      ],
+      "combined_score": 0.3604
+    },
+    {
+      "subject": "Entity 18",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.3775
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is medium (0.69)"
+      ],
+      "combined_score": 0.3467
+    },
+    {
+      "subject": "Entity 15",
+      "reasons": [
+        "ML model risk is high (0.80)"
+      ],
+      "combined_score": 0.4023
+    },
+    {
+      "subject": "Entity 17",
+      "reasons": [
+        "ML model risk is medium (0.67)"
+      ],
+      "combined_score": 0.3368
+    },
+    {
+      "subject": "Entity 08",
+      "reasons": [
+        "ML model risk is high (0.77)"
+      ],
+      "combined_score": 0.3846
+    },
+    {
+      "subject": "Entity 14",
+      "reasons": [
+        "ML model risk is high (0.76)"
+      ],
+      "combined_score": 0.3781
+    },
+    {
+      "subject": "Entity 12",
+      "reasons": [
+        "ML model risk is high (0.83)"
+      ],
+      "combined_score": 0.4165
+    },
+    {
+      "subject": "Entity 18",
+      "reasons": [
+        "ML model risk is high (0.81)"
+      ],
+      "combined_score": 0.4063
+    }
+  ],
+  "drift": {
+    "summary": "PSI 6.5612 (significant)",
+    "psi": 6.5612,
+    "level": "significant",
+    "needs_review": true
+  },
+  "run_id": 2
+}
